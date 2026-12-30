@@ -2,6 +2,8 @@
 
 Can you trust that eval score, or the gap between two?
 
+**[Open the live demo](https://rakesh0x.github.io/eval-trust-report/)**
+
 In HUD's SDK, `job.reward` averages in rollouts whose agent crashed mid-run, and `job.errors` does not list them ([hud-python#836](https://github.com/hud-evals/hud-python/issues/836), reported by ishan-nerlekar). So an outage can look like a worse agent.
 
 The demo runs one scripted agent twice through HUD's real SDK. On the second run the model gateway fails on 10 of 40 tasks:
