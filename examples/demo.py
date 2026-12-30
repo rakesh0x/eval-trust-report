@@ -11,9 +11,15 @@ from pathlib import Path
 
 os.environ["HUD_TELEMETRY_ENABLED"] = "false"
 
-from hud import Agent, Environment, Run, Taskset  # noqa: E402
+from hud import Environment, Run, Taskset  # noqa: E402
 from hud.eval.job import Job  # noqa: E402
-from hud.runtimes import LocalRuntime  # noqa: E402
+
+try:  # HUD 0.7
+    from hud import Agent
+    from hud.runtimes import LocalRuntime
+except ImportError:  # HUD 0.6
+    from hud.agents.base import Agent
+    from hud.runtime import LocalRuntime
 
 from eval_trust import compare, read, summarize  # noqa: E402
 from eval_trust.html import page  # noqa: E402
@@ -33,13 +39,18 @@ async def add(a: int, b: int):
     yield 1.0 if answer == str(a + b) else 0.0
 
 
+def asked(run: Run) -> str:
+    """The task's prompt, from the first user step."""
+    return next(step for step in run.trace.steps if step.source == "user").messages[0].content.text
+
+
 class Adder(Agent):
     def __init__(self, outage: bool) -> None:
         super().__init__()
         self.outage = outage
 
-    async def __call__(self, run: Run, prompt: str) -> None:
-        a, b = (int(x) for x in prompt.split("+"))
+    async def __call__(self, run: Run) -> None:
+        a, b = (int(x) for x in asked(run).split("+"))
         down = self.outage and a in OUTAGE
         if down and a not in LATE:
             raise ConnectionError("403 from model gateway")

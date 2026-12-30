@@ -21,6 +21,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-00"
@@ -46,6 +47,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-01"
@@ -71,6 +73,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-02"
@@ -96,6 +99,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-03"
@@ -121,6 +125,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-04"
@@ -146,6 +151,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-05"
@@ -171,6 +177,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-06"
@@ -196,6 +203,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-07"
@@ -221,6 +229,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-08"
@@ -246,6 +255,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-09"
@@ -271,6 +281,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-10"
@@ -296,6 +307,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-11"
@@ -321,6 +333,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-12"
@@ -346,6 +359,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-13"
@@ -371,6 +385,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-14"
@@ -396,6 +411,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-15"
@@ -421,6 +437,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-16"
@@ -446,6 +463,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-17"
@@ -471,6 +489,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-18"
@@ -496,6 +515,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-19"
@@ -521,6 +541,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-20"
@@ -546,6 +567,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-21"
@@ -571,6 +593,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-22"
@@ -596,6 +619,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-23"
@@ -621,6 +645,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-24"
@@ -646,6 +671,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-25"
@@ -671,6 +697,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-26"
@@ -696,6 +723,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-27"
@@ -721,6 +749,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-28"
@@ -746,6 +775,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-29"
@@ -771,6 +801,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-30"
@@ -796,6 +827,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-31"
@@ -821,6 +853,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-32"
@@ -846,6 +879,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-33"
@@ -871,6 +905,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-34"
@@ -896,6 +931,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-35"
@@ -921,6 +957,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-36"
@@ -946,6 +983,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-37"
@@ -971,6 +1009,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-38"
@@ -996,6 +1035,7 @@
     "done": true,
     "content": null,
     "info": {},
+    "isError": false,
     "subscores": null
    },
    "slug": "sum-39"

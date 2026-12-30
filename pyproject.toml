@@ -5,7 +5,7 @@ description = "Tells you whether a HUD eval score, or the gap between two, can b
 requires-python = ">=3.12"
 dependencies = []
 [project.optional-dependencies]
-demo = ["hud", "pytest"]
+demo = ["hud>=0.6.29", "pytest"]
 [project.scripts]
 eval-trust = "eval_trust.cli:main"
 [build-system]
