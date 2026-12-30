@@ -2,8 +2,17 @@ import random
 
 import pytest
 from hud.eval.job import Job
-from hud.types.grade import Grade
-from hud.types.trace import SystemStep, Trace
+
+try:  # HUD 0.7
+    from hud.types.grade import Grade
+    from hud.types.trace import SystemStep, Trace
+
+    NEW = True
+except ImportError:  # HUD 0.6
+    from hud import Grade
+    from hud.types import Step, Trace
+
+    NEW = False
 
 from eval_trust import compare, read, summarize
 from eval_trust.outcomes import Rollout, cause_of
@@ -11,8 +20,14 @@ from eval_trust.stats import by_task, interval, sign_flip_p
 
 
 def trace(slug, status, reward, error=None):
-    steps = [SystemStep(error=error)] if error else []
-    return Trace(slug=slug, status=status, grade=None if reward is None else Grade(reward=reward), steps=steps)
+    """A real HUD trace, in the shape the installed version uses."""
+    if NEW:
+        steps = [SystemStep(error=error)] if error else []
+        return Trace(slug=slug, status=status, grade=None if reward is None else Grade(reward=reward), steps=steps)
+    steps = [Step(source="system", error=error)] if error else []
+    grade = Grade.ungraded() if reward is None else Grade(reward=reward)
+    late = status == "timeout"
+    return Trace(slug=slug, status="error" if late else status, stop_reason="timeout" if late else None, grade=grade, steps=steps)
 
 
 def test_it_shows_the_crashes_that_hud_averages_in():
@@ -32,6 +47,14 @@ def test_it_shows_the_crashes_that_hud_averages_in():
 def test_a_saved_job_reads_the_same_as_a_live_one():
     job = Job(name="t", traces=[trace("a", "completed", 0.5), trace("b", "error", None, "boom")])
     assert read({"traces": [t.model_dump(mode="json") for t in job.traces]}) == read(job)
+
+
+def test_a_failed_grade_is_not_a_zero():
+    job = Job(name="t", traces=[trace("a", "completed", 1.0), trace("b", "error", None, "grader crashed")])
+    for source in (job, {"traces": [t.model_dump(mode="json") for t in job.traces]}):
+        s = summarize(read(source))
+        assert s.reported == job.reward == 1.0
+        assert s.outcomes == {"clean": 1, "ungraded": 1}
 
 
 def test_a_timeout_is_the_agents_own_result():
