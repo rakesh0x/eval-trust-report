@@ -2,7 +2,7 @@
 
 Can you trust that eval score, or the gap between two?
 
-**[Open the live demo](https://rakesh0x.github.io/eval-trust-report/)**
+**[Open the live demo](https://rakeshisanengineer.tech/eval-trust)**
 
 In HUD's SDK, `job.reward` averages in rollouts whose agent crashed mid-run, and `job.errors` does not list them ([hud-python#836](https://github.com/hud-evals/hud-python/issues/836), reported by ishan-nerlekar). So an outage can look like a worse agent.
 
