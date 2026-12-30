@@ -30,7 +30,8 @@ def _get(item: Any, name: str) -> Any:
 
 def _reward(trace: Any) -> float | None:
     grade = _get(trace, "grade")
-    if grade is None:
+    # HUD 0.6 marks a failed grade with a flag (and a 0.0 reward); 0.7 has no grade at all.
+    if grade is None or _get(grade, "is_error") or _get(grade, "isError"):
         return None
     # HUD writes the reward as "score" when it saves a trace.
     value = _get(grade, "reward")
@@ -59,7 +60,7 @@ def read(job: Any) -> list[Rollout]:
         outcome: Outcome
         if reward is None:
             outcome = "ungraded"
-        elif status == "timeout":
+        elif status == "timeout" or (status == "error" and _get(trace, "stop_reason") == "timeout"):
             outcome = "timeout"
         elif status in ("error", "cancelled"):
             outcome = "crashed"
