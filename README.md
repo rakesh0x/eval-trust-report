@@ -14,7 +14,8 @@ Open `examples/report.html` for the full page.
 
 ## Use it
 
-    uv venv --python 3.12 && uv pip install -e ".[demo]"
+    uv venv --python 3.12 && source .venv/bin/activate
+    uv pip install -e ".[demo]"
     python examples/demo.py                    # no model, no API key
     eval-trust monday.json tuesday.json --html report.html
 
@@ -35,4 +36,4 @@ The tests include simulations: the range held the true score at least 95% of the
 
 ## Limits
 
-The demo agent and its outage are scripted. Error causes are guessed from the message text. Ranges need rewards between 0 and 1. Tested on hud-python commit `5e6b9a6` (30 December 2026).
+The demo agent and its outage are scripted. Error causes are guessed from the message text. Ranges need rewards between 0 and 1. Tested on hud 0.6.29, the current release, and on the unreleased 0.7 code (commit `5e6b9a6`), both on 30 December 2026.
